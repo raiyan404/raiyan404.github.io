@@ -5,17 +5,17 @@
   {
     "id": "skies-and-light",
     "title": "Skies & Light",
-    "coverPhotoId": "photo-052"
+    "coverPhotoId": "photo-057"
   },
   {
     "id": "street-life",
     "title": "Street Life",
-    "coverPhotoId": "photo-094"
+    "coverPhotoId": "photo-099"
   },
   {
     "id": "urban-nature",
     "title": "Urban Nature",
-    "coverPhotoId": "photo-127"
+    "coverPhotoId": "photo-136"
   },
   {
     "id": "architecture-and-structure",
@@ -25,12 +25,12 @@
   {
     "id": "still-life-and-interiors",
     "title": "Still Life & Interiors",
-    "coverPhotoId": "photo-080"
+    "coverPhotoId": "photo-085"
   },
   {
     "id": "quiet-moments",
     "title": "Quiet Moments",
-    "coverPhotoId": "photo-037"
+    "coverPhotoId": "photo-042"
   }
 ];
   const PHOTOS = [
@@ -828,6 +828,39 @@
   },
   {
     "id": "photo-028",
+    "filename": "petals-by-the-timber.jpg",
+    "displayUrl": "photos/display/petals-by-the-timber.webp",
+    "thumbUrl": "photos/thumbs/petals-by-the-timber.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoYAA8APu1iqk4ppaQiMAgBMB2JZwAAWloFMrh/fW1hkG5cAP7wy53xUqGIZXHW88Qlj8bMmaXbDyYf0Lb3N0c4paEgpmEWN7/rNPYShxe2rBnZ67yTq4TdBnxJTXKFuOtGfM/7Jktrz+lvEWgOAAAA",
+    "width": 5305,
+    "height": 3216,
+    "aspectRatio": 1.65,
+    "orientation": "landscape",
+    "title": "Petals by the Timber",
+    "collection": "quiet-moments",
+    "tags": [
+      "quiet moments",
+      "portulaca",
+      "timber",
+      "rustic",
+      "monochrome",
+      "macro",
+      "petals",
+      "texture"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/40s",
+      "aperture": "f/6.3",
+      "iso": "ISO 100",
+      "focalLength": "45mm",
+      "date": "2026-11-28 12:16:16"
+    }
+  },
+  {
+    "id": "photo-029",
     "filename": "sentinel-on-the-parapet.jpg",
     "displayUrl": "photos/display/sentinel-on-the-parapet.webp",
     "thumbUrl": "photos/thumbs/sentinel-on-the-parapet.webp",
@@ -856,7 +889,40 @@
     }
   },
   {
-    "id": "photo-029",
+    "id": "photo-030",
+    "filename": "shell-upon-shell.jpg",
+    "displayUrl": "photos/display/shell-upon-shell.webp",
+    "thumbUrl": "photos/thumbs/shell-upon-shell.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JZQC+SCFNo0Pa0ZcrsMAA/vDLo21Fo+cr2/DTo74JBsUk+oEmHlMx8qApaZvdrxkPhqENZrFfdMgA",
+    "width": 5910,
+    "height": 3547,
+    "aspectRatio": 1.666,
+    "orientation": "landscape",
+    "title": "Shell Upon Shell",
+    "collection": "quiet-moments",
+    "tags": [
+      "quiet moments",
+      "turtles",
+      "stacked",
+      "basking",
+      "reptile",
+      "water",
+      "pond",
+      "humor"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/80s",
+      "aperture": "f/6.3",
+      "iso": "ISO 1600",
+      "focalLength": "43mm",
+      "date": "2026-11-28 16:40:26"
+    }
+  },
+  {
+    "id": "photo-031",
     "filename": "slumber-in-the-sand.jpg",
     "displayUrl": "photos/display/slumber-in-the-sand.webp",
     "thumbUrl": "photos/thumbs/slumber-in-the-sand.webp",
@@ -882,7 +948,7 @@
     }
   },
   {
-    "id": "photo-030",
+    "id": "photo-032",
     "filename": "tangle-of-wire-branch.jpg",
     "displayUrl": "photos/display/tangle-of-wire-branch.webp",
     "thumbUrl": "photos/thumbs/tangle-of-wire-branch.webp",
@@ -911,7 +977,7 @@
     }
   },
   {
-    "id": "photo-031",
+    "id": "photo-033",
     "filename": "the-amber-gaze.jpg",
     "displayUrl": "photos/display/the-amber-gaze.webp",
     "thumbUrl": "photos/thumbs/the-amber-gaze.webp",
@@ -944,7 +1010,40 @@
     }
   },
   {
-    "id": "photo-032",
+    "id": "photo-034",
+    "filename": "the-garden-cistern.jpg",
+    "displayUrl": "photos/display/the-garden-cistern.webp",
+    "thumbUrl": "photos/thumbs/the-garden-cistern.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JZwAAUyux6aIUs4oi0Ac/mgAA/ukETpA40Gro9QQXDeFM2RQ/xmx+afAPLXZsJ3s57G0GvgkQMfaxaCVBaplpVz+ehQAA",
+    "width": 6016,
+    "height": 4012,
+    "aspectRatio": 1.5,
+    "orientation": "landscape",
+    "title": "The Garden Cistern",
+    "collection": "quiet-moments",
+    "tags": [
+      "quiet moments",
+      "cistern",
+      "water",
+      "basin",
+      "garden",
+      "ripples",
+      "overhead",
+      "tranquil"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/80s",
+      "aperture": "f/6.3",
+      "iso": "ISO 1600",
+      "focalLength": "16mm",
+      "date": "2026-11-28 16:40:43"
+    }
+  },
+  {
+    "id": "photo-035",
     "filename": "the-lone-sentinel.jpg",
     "displayUrl": "photos/display/the-lone-sentinel.webp",
     "thumbUrl": "photos/thumbs/the-lone-sentinel.webp",
@@ -973,7 +1072,7 @@
     }
   },
   {
-    "id": "photo-033",
+    "id": "photo-036",
     "filename": "the-rooftop-solitude.jpg",
     "displayUrl": "photos/display/the-rooftop-solitude.webp",
     "thumbUrl": "photos/thumbs/the-rooftop-solitude.webp",
@@ -1006,7 +1105,7 @@
     }
   },
   {
-    "id": "photo-034",
+    "id": "photo-037",
     "filename": "the-slumbering-stray.jpg",
     "displayUrl": "photos/display/the-slumbering-stray.webp",
     "thumbUrl": "photos/thumbs/the-slumbering-stray.webp",
@@ -1035,7 +1134,40 @@
     }
   },
   {
-    "id": "photo-035",
+    "id": "photo-038",
+    "filename": "the-solitary-weaver.jpg",
+    "displayUrl": "photos/display/the-solitary-weaver.webp",
+    "thumbUrl": "photos/thumbs/the-solitary-weaver.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAgCdASoYAA4APu1iqU2ppaQiMAgBMB2JZwC+SDKUAAD+78CmSOKjK77aHcGAAAA=",
+    "width": 2976,
+    "height": 1702,
+    "aspectRatio": 1.749,
+    "orientation": "landscape",
+    "title": "The Solitary Weaver",
+    "collection": "quiet-moments",
+    "tags": [
+      "quiet moments",
+      "spider",
+      "web",
+      "silk",
+      "nocturnal",
+      "solitary",
+      "macro",
+      "darkness"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/30s",
+      "aperture": "f/7.1",
+      "iso": "ISO 1600",
+      "focalLength": "45mm",
+      "date": "2026-11-28 18:58:59"
+    }
+  },
+  {
+    "id": "photo-039",
     "filename": "the-twilight-perch.jpg",
     "displayUrl": "photos/display/the-twilight-perch.webp",
     "thumbUrl": "photos/thumbs/the-twilight-perch.webp",
@@ -1068,7 +1200,40 @@
     }
   },
   {
-    "id": "photo-036",
+    "id": "photo-040",
+    "filename": "turquoise-currents.jpg",
+    "displayUrl": "photos/display/turquoise-currents.webp",
+    "thumbUrl": "photos/thumbs/turquoise-currents.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYABAAPu1iqk4ppaQiMAgBMB2JQBadAx4m0O1C5v2C02wEAP7unv+q1Jd5WcW5TIqaJDHnJNttX7ezxEzkR9dMyO4rV0R0+s6RgVpwdAA=",
+    "width": 6016,
+    "height": 4012,
+    "aspectRatio": 1.5,
+    "orientation": "landscape",
+    "title": "Turquoise Currents",
+    "collection": "quiet-moments",
+    "tags": [
+      "quiet moments",
+      "water",
+      "turquoise",
+      "teal",
+      "ripples",
+      "currents",
+      "abstract",
+      "texture"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/80s",
+      "aperture": "f/6.3",
+      "iso": "ISO 1250",
+      "focalLength": "44mm",
+      "date": "2026-11-28 16:53:13"
+    }
+  },
+  {
+    "id": "photo-041",
     "filename": "withered-bouquet.jpg",
     "displayUrl": "photos/display/withered-bouquet.webp",
     "thumbUrl": "photos/thumbs/withered-bouquet.webp",
@@ -1097,7 +1262,7 @@
     }
   },
   {
-    "id": "photo-037",
+    "id": "photo-042",
     "filename": "yellow-truck-solitude.jpg",
     "displayUrl": "photos/display/yellow-truck-solitude.webp",
     "thumbUrl": "photos/thumbs/yellow-truck-solitude.webp",
@@ -1126,7 +1291,7 @@
     }
   },
   {
-    "id": "photo-038",
+    "id": "photo-043",
     "filename": "amber-reflections-at-sunset.jpg",
     "displayUrl": "photos/display/amber-reflections-at-sunset.webp",
     "thumbUrl": "photos/thumbs/amber-reflections-at-sunset.webp",
@@ -1155,7 +1320,7 @@
     }
   },
   {
-    "id": "photo-039",
+    "id": "photo-044",
     "filename": "anvil-at-17-46.jpg",
     "displayUrl": "photos/display/anvil-at-17-46.webp",
     "thumbUrl": "photos/thumbs/anvil-at-17-46.webp",
@@ -1184,7 +1349,7 @@
     }
   },
   {
-    "id": "photo-040",
+    "id": "photo-045",
     "filename": "crepuscular-twilight.jpg",
     "displayUrl": "photos/display/crepuscular-twilight.webp",
     "thumbUrl": "photos/thumbs/crepuscular-twilight.webp",
@@ -1217,7 +1382,7 @@
     }
   },
   {
-    "id": "photo-041",
+    "id": "photo-046",
     "filename": "crescent-over-the-gantry.jpg",
     "displayUrl": "photos/display/crescent-over-the-gantry.webp",
     "thumbUrl": "photos/thumbs/crescent-over-the-gantry.webp",
@@ -1246,7 +1411,7 @@
     }
   },
   {
-    "id": "photo-042",
+    "id": "photo-047",
     "filename": "dusk-gradient.jpg",
     "displayUrl": "photos/display/dusk-gradient.webp",
     "thumbUrl": "photos/thumbs/dusk-gradient.webp",
@@ -1275,7 +1440,7 @@
     }
   },
   {
-    "id": "photo-043",
+    "id": "photo-048",
     "filename": "ember-on-the-horizon.jpg",
     "displayUrl": "photos/display/ember-on-the-horizon.webp",
     "thumbUrl": "photos/thumbs/ember-on-the-horizon.webp",
@@ -1304,7 +1469,7 @@
     }
   },
   {
-    "id": "photo-044",
+    "id": "photo-049",
     "filename": "flaming-cirrus.jpg",
     "displayUrl": "photos/display/flaming-cirrus.webp",
     "thumbUrl": "photos/thumbs/flaming-cirrus.webp",
@@ -1333,7 +1498,7 @@
     }
   },
   {
-    "id": "photo-045",
+    "id": "photo-050",
     "filename": "flight-at-dusk.jpg",
     "displayUrl": "photos/display/flight-at-dusk.webp",
     "thumbUrl": "photos/thumbs/flight-at-dusk.webp",
@@ -1366,7 +1531,7 @@
     }
   },
   {
-    "id": "photo-046",
+    "id": "photo-051",
     "filename": "mackerel-sky.jpg",
     "displayUrl": "photos/display/mackerel-sky.webp",
     "thumbUrl": "photos/thumbs/mackerel-sky.webp",
@@ -1395,7 +1560,7 @@
     }
   },
   {
-    "id": "photo-047",
+    "id": "photo-052",
     "filename": "monolith-cloud.jpg",
     "displayUrl": "photos/display/monolith-cloud.webp",
     "thumbUrl": "photos/thumbs/monolith-cloud.webp",
@@ -1424,7 +1589,7 @@
     }
   },
   {
-    "id": "photo-048",
+    "id": "photo-053",
     "filename": "rooftop-canyon-sunset.jpg",
     "displayUrl": "photos/display/rooftop-canyon-sunset.webp",
     "thumbUrl": "photos/thumbs/rooftop-canyon-sunset.webp",
@@ -1453,7 +1618,7 @@
     }
   },
   {
-    "id": "photo-049",
+    "id": "photo-054",
     "filename": "solar-corona-over-concrete.jpg",
     "displayUrl": "photos/display/solar-corona-over-concrete.webp",
     "thumbUrl": "photos/thumbs/solar-corona-over-concrete.webp",
@@ -1482,7 +1647,7 @@
     }
   },
   {
-    "id": "photo-050",
+    "id": "photo-055",
     "filename": "solar-flare-through-the-canopy.jpg",
     "displayUrl": "photos/display/solar-flare-through-the-canopy.webp",
     "thumbUrl": "photos/thumbs/solar-flare-through-the-canopy.webp",
@@ -1511,7 +1676,7 @@
     }
   },
   {
-    "id": "photo-051",
+    "id": "photo-056",
     "filename": "swallows-in-the-tempest.jpg",
     "displayUrl": "photos/display/swallows-in-the-tempest.webp",
     "thumbUrl": "photos/thumbs/swallows-in-the-tempest.webp",
@@ -1540,7 +1705,7 @@
     }
   },
   {
-    "id": "photo-052",
+    "id": "photo-057",
     "filename": "the-burning-cloud.jpg",
     "displayUrl": "photos/display/the-burning-cloud.webp",
     "thumbUrl": "photos/thumbs/the-burning-cloud.webp",
@@ -1569,7 +1734,7 @@
     }
   },
   {
-    "id": "photo-053",
+    "id": "photo-058",
     "filename": "the-setting-ember.jpg",
     "displayUrl": "photos/display/the-setting-ember.webp",
     "thumbUrl": "photos/thumbs/the-setting-ember.webp",
@@ -1602,7 +1767,7 @@
     }
   },
   {
-    "id": "photo-054",
+    "id": "photo-059",
     "filename": "alice-in-chains-jar-of-flies.jpg",
     "displayUrl": "photos/display/alice-in-chains-jar-of-flies.webp",
     "thumbUrl": "photos/thumbs/alice-in-chains-jar-of-flies.webp",
@@ -1631,7 +1796,7 @@
     }
   },
   {
-    "id": "photo-055",
+    "id": "photo-060",
     "filename": "amy-lee-fallen.jpg",
     "displayUrl": "photos/display/amy-lee-fallen.webp",
     "thumbUrl": "photos/thumbs/amy-lee-fallen.webp",
@@ -1660,7 +1825,7 @@
     }
   },
   {
-    "id": "photo-056",
+    "id": "photo-061",
     "filename": "blizzard-of-ozz.jpg",
     "displayUrl": "photos/display/blizzard-of-ozz.webp",
     "thumbUrl": "photos/thumbs/blizzard-of-ozz.webp",
@@ -1689,7 +1854,7 @@
     }
   },
   {
-    "id": "photo-057",
+    "id": "photo-062",
     "filename": "glass-clay-vinyl.jpg",
     "displayUrl": "photos/display/glass-clay-vinyl.webp",
     "thumbUrl": "photos/thumbs/glass-clay-vinyl.webp",
@@ -1718,7 +1883,7 @@
     }
   },
   {
-    "id": "photo-058",
+    "id": "photo-063",
     "filename": "groove-stylus.jpg",
     "displayUrl": "photos/display/groove-stylus.webp",
     "thumbUrl": "photos/thumbs/groove-stylus.webp",
@@ -1747,7 +1912,7 @@
     }
   },
   {
-    "id": "photo-059",
+    "id": "photo-064",
     "filename": "images-and-words.jpg",
     "displayUrl": "photos/display/images-and-words.webp",
     "thumbUrl": "photos/thumbs/images-and-words.webp",
@@ -1776,7 +1941,7 @@
     }
   },
   {
-    "id": "photo-060",
+    "id": "photo-065",
     "filename": "in-utero-angel.jpg",
     "displayUrl": "photos/display/in-utero-angel.webp",
     "thumbUrl": "photos/thumbs/in-utero-angel.webp",
@@ -1805,7 +1970,7 @@
     }
   },
   {
-    "id": "photo-061",
+    "id": "photo-066",
     "filename": "journey-escape.jpg",
     "displayUrl": "photos/display/journey-escape.webp",
     "thumbUrl": "photos/thumbs/journey-escape.webp",
@@ -1834,7 +1999,7 @@
     }
   },
   {
-    "id": "photo-062",
+    "id": "photo-067",
     "filename": "meddle-in-cyan-rust.jpg",
     "displayUrl": "photos/display/meddle-in-cyan-rust.webp",
     "thumbUrl": "photos/thumbs/meddle-in-cyan-rust.webp",
@@ -1863,7 +2028,7 @@
     }
   },
   {
-    "id": "photo-063",
+    "id": "photo-068",
     "filename": "nirvana-nevermind.jpg",
     "displayUrl": "photos/display/nirvana-nevermind.webp",
     "thumbUrl": "photos/thumbs/nirvana-nevermind.webp",
@@ -1892,7 +2057,7 @@
     }
   },
   {
-    "id": "photo-064",
+    "id": "photo-069",
     "filename": "obscured-by-clouds.jpg",
     "displayUrl": "photos/display/obscured-by-clouds.webp",
     "thumbUrl": "photos/thumbs/obscured-by-clouds.webp",
@@ -1921,7 +2086,7 @@
     }
   },
   {
-    "id": "photo-065",
+    "id": "photo-070",
     "filename": "parasomnia.jpg",
     "displayUrl": "photos/display/parasomnia.webp",
     "thumbUrl": "photos/thumbs/parasomnia.webp",
@@ -1950,7 +2115,7 @@
     }
   },
   {
-    "id": "photo-066",
+    "id": "photo-071",
     "filename": "pearl-jam-in-amber.jpg",
     "displayUrl": "photos/display/pearl-jam-in-amber.webp",
     "thumbUrl": "photos/thumbs/pearl-jam-in-amber.webp",
@@ -1979,7 +2144,7 @@
     }
   },
   {
-    "id": "photo-067",
+    "id": "photo-072",
     "filename": "pink-floyd-at-pompeii.jpg",
     "displayUrl": "photos/display/pink-floyd-at-pompeii.webp",
     "thumbUrl": "photos/thumbs/pink-floyd-at-pompeii.webp",
@@ -2008,7 +2173,7 @@
     }
   },
   {
-    "id": "photo-068",
+    "id": "photo-073",
     "filename": "piper-at-the-gates-of-dawn.jpg",
     "displayUrl": "photos/display/piper-at-the-gates-of-dawn.webp",
     "thumbUrl": "photos/thumbs/piper-at-the-gates-of-dawn.webp",
@@ -2037,7 +2202,7 @@
     }
   },
   {
-    "id": "photo-069",
+    "id": "photo-074",
     "filename": "prism-in-hand.jpg",
     "displayUrl": "photos/display/prism-in-hand.webp",
     "thumbUrl": "photos/thumbs/prism-in-hand.webp",
@@ -2066,7 +2231,7 @@
     }
   },
   {
-    "id": "photo-070",
+    "id": "photo-075",
     "filename": "spinning-at-33-rpm.jpg",
     "displayUrl": "photos/display/spinning-at-33-rpm.webp",
     "thumbUrl": "photos/thumbs/spinning-at-33-rpm.webp",
@@ -2095,7 +2260,7 @@
     }
   },
   {
-    "id": "photo-071",
+    "id": "photo-076",
     "filename": "the-audiophile-sanctuary.jpg",
     "displayUrl": "photos/display/the-audiophile-sanctuary.webp",
     "thumbUrl": "photos/thumbs/the-audiophile-sanctuary.webp",
@@ -2124,7 +2289,7 @@
     }
   },
   {
-    "id": "photo-072",
+    "id": "photo-077",
     "filename": "the-doors-in-the-shadows.jpg",
     "displayUrl": "photos/display/the-doors-in-the-shadows.webp",
     "thumbUrl": "photos/thumbs/the-doors-in-the-shadows.webp",
@@ -2153,7 +2318,7 @@
     }
   },
   {
-    "id": "photo-073",
+    "id": "photo-078",
     "filename": "the-golden-shrine-of-sound.jpg",
     "displayUrl": "photos/display/the-golden-shrine-of-sound.webp",
     "thumbUrl": "photos/thumbs/the-golden-shrine-of-sound.webp",
@@ -2182,7 +2347,7 @@
     }
   },
   {
-    "id": "photo-074",
+    "id": "photo-079",
     "filename": "the-lizard-king.jpg",
     "displayUrl": "photos/display/the-lizard-king.webp",
     "thumbUrl": "photos/thumbs/the-lizard-king.webp",
@@ -2211,7 +2376,7 @@
     }
   },
   {
-    "id": "photo-075",
+    "id": "photo-080",
     "filename": "the-rebel-poet.jpg",
     "displayUrl": "photos/display/the-rebel-poet.webp",
     "thumbUrl": "photos/thumbs/the-rebel-poet.webp",
@@ -2240,7 +2405,7 @@
     }
   },
   {
-    "id": "photo-076",
+    "id": "photo-081",
     "filename": "the-terracotta-pantheon.jpg",
     "displayUrl": "photos/display/the-terracotta-pantheon.webp",
     "thumbUrl": "photos/thumbs/the-terracotta-pantheon.webp",
@@ -2269,7 +2434,7 @@
     }
   },
   {
-    "id": "photo-077",
+    "id": "photo-082",
     "filename": "the-wall-in-white.jpg",
     "displayUrl": "photos/display/the-wall-in-white.webp",
     "thumbUrl": "photos/thumbs/the-wall-in-white.webp",
@@ -2298,7 +2463,7 @@
     }
   },
   {
-    "id": "photo-078",
+    "id": "photo-083",
     "filename": "three-cheers-in-the-crates.jpg",
     "displayUrl": "photos/display/three-cheers-in-the-crates.webp",
     "thumbUrl": "photos/thumbs/three-cheers-in-the-crates.webp",
@@ -2327,7 +2492,7 @@
     }
   },
   {
-    "id": "photo-079",
+    "id": "photo-084",
     "filename": "twin-lens-tonearm.jpg",
     "displayUrl": "photos/display/twin-lens-tonearm.webp",
     "thumbUrl": "photos/thumbs/twin-lens-tonearm.webp",
@@ -2356,7 +2521,7 @@
     }
   },
   {
-    "id": "photo-080",
+    "id": "photo-085",
     "filename": "vinyl-madness.jpg",
     "displayUrl": "photos/display/vinyl-madness.webp",
     "thumbUrl": "photos/thumbs/vinyl-madness.webp",
@@ -2385,7 +2550,7 @@
     }
   },
   {
-    "id": "photo-081",
+    "id": "photo-086",
     "filename": "wish-you-were-here.jpg",
     "displayUrl": "photos/display/wish-you-were-here.webp",
     "thumbUrl": "photos/thumbs/wish-you-were-here.webp",
@@ -2414,7 +2579,7 @@
     }
   },
   {
-    "id": "photo-082",
+    "id": "photo-087",
     "filename": "carriers-of-cold.jpg",
     "displayUrl": "photos/display/carriers-of-cold.webp",
     "thumbUrl": "photos/thumbs/carriers-of-cold.webp",
@@ -2443,7 +2608,7 @@
     }
   },
   {
-    "id": "photo-083",
+    "id": "photo-088",
     "filename": "daily-breadth.jpg",
     "displayUrl": "photos/display/daily-breadth.webp",
     "thumbUrl": "photos/thumbs/daily-breadth.webp",
@@ -2472,7 +2637,7 @@
     }
   },
   {
-    "id": "photo-084",
+    "id": "photo-089",
     "filename": "embers-and-kernels.jpg",
     "displayUrl": "photos/display/embers-and-kernels.webp",
     "thumbUrl": "photos/thumbs/embers-and-kernels.webp",
@@ -2505,7 +2670,7 @@
     }
   },
   {
-    "id": "photo-085",
+    "id": "photo-090",
     "filename": "green-husks.jpg",
     "displayUrl": "photos/display/green-husks.webp",
     "thumbUrl": "photos/thumbs/green-husks.webp",
@@ -2538,7 +2703,7 @@
     }
   },
   {
-    "id": "photo-086",
+    "id": "photo-091",
     "filename": "silk-and-shuck.jpg",
     "displayUrl": "photos/display/silk-and-shuck.webp",
     "thumbUrl": "photos/thumbs/silk-and-shuck.webp",
@@ -2571,7 +2736,7 @@
     }
   },
   {
-    "id": "photo-087",
+    "id": "photo-092",
     "filename": "stop-growth.jpg",
     "displayUrl": "photos/display/stop-growth.webp",
     "thumbUrl": "photos/thumbs/stop-growth.webp",
@@ -2600,7 +2765,7 @@
     }
   },
   {
-    "id": "photo-088",
+    "id": "photo-093",
     "filename": "the-balloon-seller.jpg",
     "displayUrl": "photos/display/the-balloon-seller.webp",
     "thumbUrl": "photos/thumbs/the-balloon-seller.webp",
@@ -2629,7 +2794,7 @@
     }
   },
   {
-    "id": "photo-089",
+    "id": "photo-094",
     "filename": "the-noon-porter.jpg",
     "displayUrl": "photos/display/the-noon-porter.webp",
     "thumbUrl": "photos/thumbs/the-noon-porter.webp",
@@ -2658,7 +2823,7 @@
     }
   },
   {
-    "id": "photo-090",
+    "id": "photo-095",
     "filename": "the-older-brother.jpg",
     "displayUrl": "photos/display/the-older-brother.webp",
     "thumbUrl": "photos/thumbs/the-older-brother.webp",
@@ -2687,7 +2852,7 @@
     }
   },
   {
-    "id": "photo-091",
+    "id": "photo-096",
     "filename": "the-roadside-roaster.jpg",
     "displayUrl": "photos/display/the-roadside-roaster.webp",
     "thumbUrl": "photos/thumbs/the-roadside-roaster.webp",
@@ -2720,7 +2885,7 @@
     }
   },
   {
-    "id": "photo-092",
+    "id": "photo-097",
     "filename": "the-street-welder.jpg",
     "displayUrl": "photos/display/the-street-welder.webp",
     "thumbUrl": "photos/thumbs/the-street-welder.webp",
@@ -2753,7 +2918,7 @@
     }
   },
   {
-    "id": "photo-093",
+    "id": "photo-098",
     "filename": "tungsten-greens.jpg",
     "displayUrl": "photos/display/tungsten-greens.webp",
     "thumbUrl": "photos/thumbs/tungsten-greens.webp",
@@ -2782,7 +2947,7 @@
     }
   },
   {
-    "id": "photo-094",
+    "id": "photo-099",
     "filename": "university-avenue-at-dusk.jpg",
     "displayUrl": "photos/display/university-avenue-at-dusk.webp",
     "thumbUrl": "photos/thumbs/university-avenue-at-dusk.webp",
@@ -2811,7 +2976,7 @@
     }
   },
   {
-    "id": "photo-095",
+    "id": "photo-100",
     "filename": "autumn-against-blue.jpg",
     "displayUrl": "photos/display/autumn-against-blue.webp",
     "thumbUrl": "photos/thumbs/autumn-against-blue.webp",
@@ -2844,7 +3009,7 @@
     }
   },
   {
-    "id": "photo-096",
+    "id": "photo-101",
     "filename": "canopy-bridge.jpg",
     "displayUrl": "photos/display/canopy-bridge.webp",
     "thumbUrl": "photos/thumbs/canopy-bridge.webp",
@@ -2873,7 +3038,7 @@
     }
   },
   {
-    "id": "photo-097",
+    "id": "photo-102",
     "filename": "cascading-balconies.jpg",
     "displayUrl": "photos/display/cascading-balconies.webp",
     "thumbUrl": "photos/thumbs/cascading-balconies.webp",
@@ -2902,7 +3067,7 @@
     }
   },
   {
-    "id": "photo-098",
+    "id": "photo-103",
     "filename": "epiphytes-louvers.jpg",
     "displayUrl": "photos/display/epiphytes-louvers.webp",
     "thumbUrl": "photos/thumbs/epiphytes-louvers.webp",
@@ -2931,7 +3096,7 @@
     }
   },
   {
-    "id": "photo-099",
+    "id": "photo-104",
     "filename": "fractal-limbs.jpg",
     "displayUrl": "photos/display/fractal-limbs.webp",
     "thumbUrl": "photos/thumbs/fractal-limbs.webp",
@@ -2960,7 +3125,7 @@
     }
   },
   {
-    "id": "photo-100",
+    "id": "photo-105",
     "filename": "lantern-in-the-leaves.jpg",
     "displayUrl": "photos/display/lantern-in-the-leaves.webp",
     "thumbUrl": "photos/thumbs/lantern-in-the-leaves.webp",
@@ -2989,7 +3154,7 @@
     }
   },
   {
-    "id": "photo-101",
+    "id": "photo-106",
     "filename": "life-in-the-fracture.jpg",
     "displayUrl": "photos/display/life-in-the-fracture.webp",
     "thumbUrl": "photos/thumbs/life-in-the-fracture.webp",
@@ -3018,7 +3183,7 @@
     }
   },
   {
-    "id": "photo-102",
+    "id": "photo-107",
     "filename": "lily-pad-constellation.jpg",
     "displayUrl": "photos/display/lily-pad-constellation.webp",
     "thumbUrl": "photos/thumbs/lily-pad-constellation.webp",
@@ -3047,7 +3212,7 @@
     }
   },
   {
-    "id": "photo-103",
+    "id": "photo-108",
     "filename": "looking-skyward.jpg",
     "displayUrl": "photos/display/looking-skyward.webp",
     "thumbUrl": "photos/thumbs/looking-skyward.webp",
@@ -3076,7 +3241,7 @@
     }
   },
   {
-    "id": "photo-104",
+    "id": "photo-109",
     "filename": "magenta-in-the-shadows.jpg",
     "displayUrl": "photos/display/magenta-in-the-shadows.webp",
     "thumbUrl": "photos/thumbs/magenta-in-the-shadows.webp",
@@ -3109,7 +3274,7 @@
     }
   },
   {
-    "id": "photo-105",
+    "id": "photo-110",
     "filename": "nocturnal-bougainvillea.jpg",
     "displayUrl": "photos/display/nocturnal-bougainvillea.webp",
     "thumbUrl": "photos/thumbs/nocturnal-bougainvillea.webp",
@@ -3135,7 +3300,7 @@
     }
   },
   {
-    "id": "photo-106",
+    "id": "photo-111",
     "filename": "roots-over-the-city.jpg",
     "displayUrl": "photos/display/roots-over-the-city.webp",
     "thumbUrl": "photos/thumbs/roots-over-the-city.webp",
@@ -3168,7 +3333,7 @@
     }
   },
   {
-    "id": "photo-107",
+    "id": "photo-112",
     "filename": "stars-in-the-foliage.jpg",
     "displayUrl": "photos/display/stars-in-the-foliage.webp",
     "thumbUrl": "photos/thumbs/stars-in-the-foliage.webp",
@@ -3200,7 +3365,7 @@
     }
   },
   {
-    "id": "photo-108",
+    "id": "photo-113",
     "filename": "steel-truss-living-roots.jpg",
     "displayUrl": "photos/display/steel-truss-living-roots.webp",
     "thumbUrl": "photos/thumbs/steel-truss-living-roots.webp",
@@ -3229,7 +3394,7 @@
     }
   },
   {
-    "id": "photo-109",
+    "id": "photo-114",
     "filename": "suhrawardy-canopy.jpg",
     "displayUrl": "photos/display/suhrawardy-canopy.webp",
     "thumbUrl": "photos/thumbs/suhrawardy-canopy.webp",
@@ -3258,7 +3423,7 @@
     }
   },
   {
-    "id": "photo-110",
+    "id": "photo-115",
     "filename": "sunlight-on-green-silk.jpg",
     "displayUrl": "photos/display/sunlight-on-green-silk.webp",
     "thumbUrl": "photos/thumbs/sunlight-on-green-silk.webp",
@@ -3287,7 +3452,7 @@
     }
   },
   {
-    "id": "photo-111",
+    "id": "photo-116",
     "filename": "sunlit-bougainvillea.jpg",
     "displayUrl": "photos/display/sunlit-bougainvillea.webp",
     "thumbUrl": "photos/thumbs/sunlit-bougainvillea.webp",
@@ -3318,7 +3483,40 @@
     }
   },
   {
-    "id": "photo-112",
+    "id": "photo-117",
+    "filename": "tapestry-of-leaves.jpg",
+    "displayUrl": "photos/display/tapestry-of-leaves.webp",
+    "thumbUrl": "photos/thumbs/tapestry-of-leaves.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACQBACdASoYAAwAPu1iqU2ppaOiMAgBMB2JZQCw7ywBzxRLMakrzn7jOLhShgAA/ukjvUkImDWc3UHRVSSVHdupiDrwW7PZxGBy+Yqfd473M/XSIQsVf9SA10UafG4/K6lPrSSIsmycnNEeE94TzPhFMu6LJmi39HcYsqBRhU300o5DqeFoasm7ziSAAA==",
+    "width": 5387,
+    "height": 2767,
+    "aspectRatio": 1.947,
+    "orientation": "landscape",
+    "title": "Tapestry of Leaves",
+    "collection": "urban-nature",
+    "tags": [
+      "urban nature",
+      "groundcover",
+      "carpet",
+      "leaves",
+      "foliage",
+      "greenery",
+      "dappled light",
+      "texture"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/200s",
+      "aperture": "f/5.6",
+      "iso": "ISO 100",
+      "focalLength": "28mm",
+      "date": "2026-11-28 12:15:27"
+    }
+  },
+  {
+    "id": "photo-118",
     "filename": "tender-shoots.jpg",
     "displayUrl": "photos/display/tender-shoots.webp",
     "thumbUrl": "photos/thumbs/tender-shoots.webp",
@@ -3344,7 +3542,7 @@
     }
   },
   {
-    "id": "photo-113",
+    "id": "photo-119",
     "filename": "the-ancient-column.jpg",
     "displayUrl": "photos/display/the-ancient-column.webp",
     "thumbUrl": "photos/thumbs/the-ancient-column.webp",
@@ -3373,7 +3571,7 @@
     }
   },
   {
-    "id": "photo-114",
+    "id": "photo-120",
     "filename": "the-arching-blade.jpg",
     "displayUrl": "photos/display/the-arching-blade.webp",
     "thumbUrl": "photos/thumbs/the-arching-blade.webp",
@@ -3399,7 +3597,40 @@
     }
   },
   {
-    "id": "photo-115",
+    "id": "photo-121",
+    "filename": "the-blue-aparajita.jpg",
+    "displayUrl": "photos/display/the-blue-aparajita.webp",
+    "thumbUrl": "photos/thumbs/the-blue-aparajita.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACQAwCdASoYAA0APu1iqk2ppaQiMAgBMB2JQAAKmCMVnhdj6dQAAP7w7LHzIPgzASCT7Hzbg/N8i3SxlwnKb5Y03KHSRXYdMv2s4e5GFPuhONrmJX4zBwhbqG16H81lZN0w+cSgy31JGkGONTLVdq/IxgAAAA==",
+    "width": 5508,
+    "height": 2943,
+    "aspectRatio": 1.872,
+    "orientation": "landscape",
+    "title": "The Blue Aparajita",
+    "collection": "urban-nature",
+    "tags": [
+      "urban nature",
+      "aparajita",
+      "blue flower",
+      "flora",
+      "petals",
+      "blossom",
+      "clitoria",
+      "macro"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/640s",
+      "aperture": "f/5.6",
+      "iso": "ISO 100",
+      "focalLength": "26mm",
+      "date": "2026-11-28 12:14:36"
+    }
+  },
+  {
+    "id": "photo-122",
     "filename": "the-climbing-ivy.jpg",
     "displayUrl": "photos/display/the-climbing-ivy.webp",
     "thumbUrl": "photos/thumbs/the-climbing-ivy.webp",
@@ -3428,7 +3659,7 @@
     }
   },
   {
-    "id": "photo-116",
+    "id": "photo-123",
     "filename": "the-guava-blossom.jpg",
     "displayUrl": "photos/display/the-guava-blossom.webp",
     "thumbUrl": "photos/thumbs/the-guava-blossom.webp",
@@ -3461,7 +3692,7 @@
     }
   },
   {
-    "id": "photo-117",
+    "id": "photo-124",
     "filename": "the-iron-trellis.jpg",
     "displayUrl": "photos/display/the-iron-trellis.webp",
     "thumbUrl": "photos/thumbs/the-iron-trellis.webp",
@@ -3490,7 +3721,7 @@
     }
   },
   {
-    "id": "photo-118",
+    "id": "photo-125",
     "filename": "the-knot-of-roots.jpg",
     "displayUrl": "photos/display/the-knot-of-roots.webp",
     "thumbUrl": "photos/thumbs/the-knot-of-roots.webp",
@@ -3519,7 +3750,7 @@
     }
   },
   {
-    "id": "photo-119",
+    "id": "photo-126",
     "filename": "the-living-curtain.jpg",
     "displayUrl": "photos/display/the-living-curtain.webp",
     "thumbUrl": "photos/thumbs/the-living-curtain.webp",
@@ -3548,7 +3779,7 @@
     }
   },
   {
-    "id": "photo-120",
+    "id": "photo-127",
     "filename": "the-mirrored-lake.jpg",
     "displayUrl": "photos/display/the-mirrored-lake.webp",
     "thumbUrl": "photos/thumbs/the-mirrored-lake.webp",
@@ -3577,7 +3808,7 @@
     }
   },
   {
-    "id": "photo-121",
+    "id": "photo-128",
     "filename": "the-moored-swans.jpg",
     "displayUrl": "photos/display/the-moored-swans.webp",
     "thumbUrl": "photos/thumbs/the-moored-swans.webp",
@@ -3606,7 +3837,7 @@
     }
   },
   {
-    "id": "photo-122",
+    "id": "photo-129",
     "filename": "the-pale-blossom.jpg",
     "displayUrl": "photos/display/the-pale-blossom.webp",
     "thumbUrl": "photos/thumbs/the-pale-blossom.webp",
@@ -3632,7 +3863,73 @@
     }
   },
   {
-    "id": "photo-123",
+    "id": "photo-130",
+    "filename": "the-pink-oleander.jpg",
+    "displayUrl": "photos/display/the-pink-oleander.webp",
+    "thumbUrl": "photos/thumbs/the-pink-oleander.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwAwCdASoYAAsAPu1iqU2ppaOiMAgBMB2JaAC7ACG+5wnolk3N5QWcAP7uk8qEtxnGDOaVyPd4xXxwC6dc2EhAA/0njKQE4Hw2mYZmQPxNdkHEhlRS6wu4Q5ZC8BGhcxthNsxD2mdlEA+amIaOoMdrD1uCiWMMfKM40JQ3WONFqPcKQSr4YDEtYZn5i4f7FZG4AB23iWAAAA==",
+    "width": 5329,
+    "height": 2493,
+    "aspectRatio": 2.138,
+    "orientation": "landscape",
+    "title": "The Pink Oleander",
+    "collection": "urban-nature",
+    "tags": [
+      "urban nature",
+      "oleander",
+      "karabi",
+      "pink buds",
+      "flora",
+      "blossoms",
+      "sunlight",
+      "petals"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/200s",
+      "aperture": "f/5.6",
+      "iso": "ISO 100",
+      "focalLength": "28mm",
+      "date": "2026-11-28 12:15:39"
+    }
+  },
+  {
+    "id": "photo-131",
+    "filename": "the-rooftop-creeper.jpg",
+    "displayUrl": "photos/display/the-rooftop-creeper.webp",
+    "thumbUrl": "photos/thumbs/the-rooftop-creeper.webp",
+    "blurDataUrl": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoYAA4APu1krU2ppaSiMAgBMB2JQBOgDW24Vs0vd7Gkk/uqvqAA/oog3q7WUG7bjpgn1MdvhG5OSjRkvLXcUrrx0qhU0buZece/uc1egyHWWX8tK/8e0BdrcXuGPpobeo+TRaIo8QE7ZFNpYdFtOXF8wzhOzFhkGCoFdRyFAAA=",
+    "width": 5294,
+    "height": 3045,
+    "aspectRatio": 1.739,
+    "orientation": "landscape",
+    "title": "The Rooftop Creeper",
+    "collection": "urban-nature",
+    "tags": [
+      "urban nature",
+      "creeper",
+      "vines",
+      "sunburst",
+      "rooftop",
+      "foliage",
+      "cornice",
+      "sunlight"
+    ],
+    "featured": false,
+    "camera": {
+      "model": "Canon EOS M50",
+      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "shutter": "1/640s",
+      "aperture": "f/5.6",
+      "iso": "ISO 100",
+      "focalLength": "15mm",
+      "date": "2026-11-28 12:13:49"
+    }
+  },
+  {
+    "id": "photo-132",
     "filename": "the-solitary-jasmine.jpg",
     "displayUrl": "photos/display/the-solitary-jasmine.webp",
     "thumbUrl": "photos/thumbs/the-solitary-jasmine.webp",
@@ -3663,7 +3960,7 @@
     }
   },
   {
-    "id": "photo-124",
+    "id": "photo-133",
     "filename": "the-sprawling-canopy.jpg",
     "displayUrl": "photos/display/the-sprawling-canopy.webp",
     "thumbUrl": "photos/thumbs/the-sprawling-canopy.webp",
@@ -3692,7 +3989,7 @@
     }
   },
   {
-    "id": "photo-125",
+    "id": "photo-134",
     "filename": "the-weeping-banyan.jpg",
     "displayUrl": "photos/display/the-weeping-banyan.webp",
     "thumbUrl": "photos/thumbs/the-weeping-banyan.webp",
@@ -3721,7 +4018,7 @@
     }
   },
   {
-    "id": "photo-126",
+    "id": "photo-135",
     "filename": "urban-taro-fields.jpg",
     "displayUrl": "photos/display/urban-taro-fields.webp",
     "thumbUrl": "photos/thumbs/urban-taro-fields.webp",
@@ -3750,7 +4047,7 @@
     }
   },
   {
-    "id": "photo-127",
+    "id": "photo-136",
     "filename": "veil-of-the-banyan.jpg",
     "displayUrl": "photos/display/veil-of-the-banyan.webp",
     "thumbUrl": "photos/thumbs/veil-of-the-banyan.webp",
@@ -3779,7 +4076,7 @@
     }
   },
   {
-    "id": "photo-128",
+    "id": "photo-137",
     "filename": "wild-jasmine-grass.jpg",
     "displayUrl": "photos/display/wild-jasmine-grass.webp",
     "thumbUrl": "photos/thumbs/wild-jasmine-grass.webp",
@@ -3808,7 +4105,7 @@
     }
   },
   {
-    "id": "photo-129",
+    "id": "photo-138",
     "filename": "yellow-blossoms-on-iron.jpg",
     "displayUrl": "photos/display/yellow-blossoms-on-iron.webp",
     "thumbUrl": "photos/thumbs/yellow-blossoms-on-iron.webp",
