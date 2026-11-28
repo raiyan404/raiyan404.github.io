@@ -262,7 +262,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/50s",
       "aperture": "f/8.0",
       "iso": "ISO 100",
@@ -294,7 +294,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/100s",
       "aperture": "f/8.0",
       "iso": "ISO 100",
@@ -349,7 +349,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/6.3",
       "iso": "ISO 1000",
@@ -644,7 +644,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/8.0",
       "iso": "ISO 200",
@@ -851,7 +851,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/40s",
       "aperture": "f/6.3",
       "iso": "ISO 100",
@@ -913,7 +913,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/80s",
       "aperture": "f/6.3",
       "iso": "ISO 1600",
@@ -939,7 +939,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/6.3",
       "iso": "ISO 400",
@@ -1001,7 +1001,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/25s",
       "aperture": "f/6.3",
       "iso": "ISO 500",
@@ -1034,7 +1034,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/80s",
       "aperture": "f/6.3",
       "iso": "ISO 1600",
@@ -1096,7 +1096,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/400s",
       "aperture": "f/7.1",
       "iso": "ISO 400",
@@ -1158,7 +1158,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/7.1",
       "iso": "ISO 1600",
@@ -1191,7 +1191,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/100s",
       "aperture": "f/6.3",
       "iso": "ISO 100",
@@ -1224,7 +1224,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/80s",
       "aperture": "f/6.3",
       "iso": "ISO 1250",
@@ -1373,7 +1373,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/250s",
       "aperture": "f/6.3",
       "iso": "ISO 100",
@@ -1522,7 +1522,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/80s",
       "aperture": "f/8.0",
       "iso": "ISO 100",
@@ -1758,7 +1758,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/500s",
       "aperture": "f/8.0",
       "iso": "ISO 100",
@@ -2661,7 +2661,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/100s",
       "aperture": "f/5.0",
       "iso": "ISO 800",
@@ -2694,7 +2694,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/100s",
       "aperture": "f/4.5",
       "iso": "ISO 250",
@@ -2727,7 +2727,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/100s",
       "aperture": "f/5.0",
       "iso": "ISO 800",
@@ -2876,7 +2876,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/100s",
       "aperture": "f/5.0",
       "iso": "ISO 800",
@@ -2909,7 +2909,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/5.6",
       "iso": "ISO 400",
@@ -3000,7 +3000,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/60s",
       "aperture": "f/8.0",
       "iso": "ISO 100",
@@ -3265,7 +3265,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/160s",
       "aperture": "f/14.0",
       "iso": "ISO 1600",
@@ -3291,7 +3291,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/6.3",
       "iso": "ISO 400",
@@ -3324,7 +3324,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/60s",
       "aperture": "f/8.0",
       "iso": "ISO 200",
@@ -3356,7 +3356,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/5.6",
       "iso": "ISO 500",
@@ -3474,7 +3474,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/5.6",
       "iso": "ISO 400",
@@ -3507,7 +3507,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/200s",
       "aperture": "f/5.6",
       "iso": "ISO 100",
@@ -3533,7 +3533,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/25s",
       "aperture": "f/5.0",
       "iso": "ISO 1000",
@@ -3588,7 +3588,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/25s",
       "aperture": "f/5.0",
       "iso": "ISO 400",
@@ -3621,7 +3621,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/640s",
       "aperture": "f/5.6",
       "iso": "ISO 100",
@@ -3683,7 +3683,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/200s",
       "aperture": "f/14.0",
       "iso": "ISO 1600",
@@ -3854,7 +3854,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/6.3",
       "iso": "ISO 400",
@@ -3887,7 +3887,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/200s",
       "aperture": "f/5.6",
       "iso": "ISO 100",
@@ -3920,7 +3920,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/640s",
       "aperture": "f/5.6",
       "iso": "ISO 100",
@@ -3951,7 +3951,7 @@
     "featured": false,
     "camera": {
       "model": "Canon EOS M50",
-      "lens": "Canon EF-M15-45mm f/3.5-6.3 IS STM",
+      "lens": "EF-M 15-45mm Lens",
       "shutter": "1/30s",
       "aperture": "f/5.6",
       "iso": "ISO 400",

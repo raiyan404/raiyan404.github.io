@@ -123,7 +123,9 @@ for folder_name in sorted(subfolders):
             iso_str = f"ISO {iso}" if iso else "ISO 64"
             
             lens_model = exif_data.get('LensModel')
-            if not lens_model:
+            if 'M50' in camera_model or ('EF-M' in str(lens_model)):
+                lens_model = "EF-M 15-45mm Lens"
+            elif not lens_model:
                 if 'Sony' in camera_model or 'SO-54C' in camera_model:
                     lens_model = "Zeiss Vario-Tessar T*"
                 else:

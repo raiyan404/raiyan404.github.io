@@ -102,6 +102,8 @@
     lbIso: document.getElementById('lb-iso'),
     lbLens: document.getElementById('lb-lens'),
     lbCameraModel: document.getElementById('lb-camera-model'),
+    lbOptics: document.getElementById('lb-optics'),
+    lbOpticsLabel: document.getElementById('lb-optics-label'),
     lbDate: document.getElementById('lb-date'),
 
     // Contact Modal
@@ -751,6 +753,12 @@
     if (elements.lbIso) elements.lbIso.textContent = photo.camera.iso;
     if (elements.lbLens) elements.lbLens.textContent = photo.camera.focalLength;
     if (elements.lbCameraModel) elements.lbCameraModel.textContent = photo.camera.model;
+    if (elements.lbOptics) {
+      elements.lbOptics.textContent = photo.camera.lens || (photo.camera.model.includes('Canon') ? 'EF-M 15-45mm Lens' : 'Zeiss Vario-Tessar T*');
+    }
+    if (elements.lbOpticsLabel) {
+      elements.lbOpticsLabel.textContent = photo.camera.model.includes('Canon') ? 'LENS:' : 'OPTICS:';
+    }
     if (elements.lbDate) elements.lbDate.textContent = photo.camera.date;
     if (elements.lightboxFrameNumber) {
       elements.lightboxFrameNumber.textContent = `FRAME #${String(currentIndex >= 0 ? currentIndex + 1 : 1).padStart(3, '0')}`;
